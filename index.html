@@ -1,0 +1,527 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KTech — Department Promo</title>
+  <meta name="description" content="KTech department promo — services, projects, tech stack and contact." />
+  <link rel="stylesheet" href="css/style.css" />
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <div id="preloader" aria-hidden="true">
+    <div class="spinner"></div>
+  </div>
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="ico-py" viewBox="0 0 24 24">
+      <path d="M12 2h4a6 6 0 0 1 6 6v2H10a2 2 0 0 1-2-2V6a4 4 0 0 1 4-4z" fill="#3776AB"/>
+      <path d="M12 22H8a6 6 0 0 1-6-6v-2h12a2 2 0 0 1 2 2v2a4 4 0 0 1-4 4z" fill="#FFD43B"/>
+    </symbol>
+    <symbol id="ico-php" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="4" fill="#777BB3"/>
+      <text x="12" y="15" text-anchor="middle" font-size="9" fill="#ffffff" font-family="ui-sans-serif,Arial">PHP</text>
+    </symbol>
+    <symbol id="ico-go" viewBox="0 0 24 24">
+      <rect x="3" y="5" width="18" height="14" rx="7" fill="#00ADD8"/>
+      <text x="12" y="16" text-anchor="middle" font-size="10" fill="#002A33" font-family="ui-sans-serif,Arial">Go</text>
+    </symbol>
+    <symbol id="ico-js" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="4" fill="#F7DF1E"/>
+      <text x="12" y="16" text-anchor="middle" font-size="10" fill="#111827" font-family="ui-sans-serif,Arial">JS</text>
+    </symbol>
+    <symbol id="ico-java" viewBox="0 0 24 24">
+      <path d="M8 18c2 1 6 1 8 0" stroke="#EA580C" stroke-width="1.6" fill="none"/>
+      <path d="M12 5c1 1 0 2-1 3 2 .5 3 1.5 2 3" stroke="#EA580C" stroke-width="1.6" fill="none"/>
+      <ellipse cx="12" cy="19" rx="6" ry="2" fill="#64748B" opacity=".35"/>
+    </symbol>
+    <symbol id="ico-swift" viewBox="0 0 24 24">
+      <path d="M5 6c4 5 8 7 12 7-1.5 3-4 5-7 5-3.5 0-5.5-2.5-6-6 0-2 1-4 1-6z" fill="#FF6B00"/>
+    </symbol>
+    <symbol id="ico-rust" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="#000000"/>
+      <circle cx="12" cy="12" r="7.5" fill="none" stroke="#ffffff" stroke-width="1.3"/>
+      <circle cx="12" cy="4.5" r="0.9" fill="#ffffff"/>
+      <circle cx="12" cy="19.5" r="0.9" fill="#ffffff"/>
+      <circle cx="4.5" cy="12" r="0.9" fill="#ffffff"/>
+      <circle cx="19.5" cy="12" r="0.9" fill="#ffffff"/>
+      <circle cx="6.8" cy="6.8" r="0.9" fill="#ffffff"/>
+      <circle cx="17.2" cy="6.8" r="0.9" fill="#ffffff"/>
+      <circle cx="6.8" cy="17.2" r="0.9" fill="#ffffff"/>
+      <circle cx="17.2" cy="17.2" r="0.9" fill="#ffffff"/>
+      <text x="12" y="16" text-anchor="middle" font-size="10" fill="#ffffff" font-family="ui-sans-serif,Arial">R</text>
+    </symbol>
+    <symbol id="ico-rust-crab" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="13" rx="5.2" ry="3.6" fill="#F97316"/>
+      <circle cx="10" cy="11" r="0.8" fill="#111827"/>
+      <circle cx="14" cy="11" r="0.8" fill="#111827"/>
+      <path d="M6 12l-2-2M6 14l-2 2M18 12l2-2M18 14l2 2" stroke="#F97316" stroke-width="1.4" stroke-linecap="round"/>
+      <path d="M9 16l-2 2M15 16l2 2" stroke="#F97316" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-ts" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="3" fill="#3178C6"/>
+      <text x="12" y="16" text-anchor="middle" font-size="10" fill="#ffffff" font-family="ui-sans-serif,Arial">TS</text>
+    </symbol>
+    <symbol id="ico-react" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="2" fill="#61DAFB"/>
+      <ellipse cx="12" cy="12" rx="10" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.5"/>
+      <ellipse cx="12" cy="12" rx="10" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.5" transform="rotate(60 12 12)"/>
+      <ellipse cx="12" cy="12" rx="10" ry="4.5" fill="none" stroke="#61DAFB" stroke-width="1.5" transform="rotate(120 12 12)"/>
+    </symbol>
+    <symbol id="ico-vue" viewBox="0 0 24 24">
+      <path d="M3 4h6l3 5 3-5h6L12 21 3 4z" fill="#41B883"/>
+      <path d="M6 4h3l3 5 3-5h3L12 16 6 4z" fill="#35495E"/>
+    </symbol>
+    <symbol id="ico-next" viewBox="0 0 24 24">
+      <rect x="3" y="3" width="18" height="18" rx="3" fill="#111827"/>
+      <path d="M7 8h10v1H7zm0 4h6v1H7zm0 4h5v1H7z" fill="#fff"/>
+      <path d="M14 10l5 7" stroke="#fff"/>
+    </symbol>
+    <symbol id="ico-tailwind" viewBox="0 0 24 24">
+      <path d="M3 12c2-4 4-6 7-6 3 0 4 2 6 2 2 0 3-1 5-3-2 4-4 6-7 6-3 0-4-2-6-2-2 0-3 1-5 3zm0 6c2-4 4-6 7-6 3 0 4 2 6 2 2 0 3-1 5-3-2 4-4 6-7 6-3 0-4-2-6-2-2 0-3 1-5 3z" fill="#38BDF8"/>
+    </symbol>
+    <symbol id="ico-mui" viewBox="0 0 24 24">
+      <path d="M4 7l8 5 8-5v10l-8 5-8-5z" fill="#007FFF"/>
+      <path d="M4 7l8 5v10l-8-5V7z" fill="#004BBA" opacity=".6"/>
+    </symbol>
+    <symbol id="ico-mysql" viewBox="0 0 24 24">
+      <path d="M4 15c0 2.8 3.6 5 8 5s8-2.2 8-5-3.6-5-8-5-8 2.2-8 5z" fill="#00618A"/>
+      <ellipse cx="12" cy="10" rx="6" ry="3" fill="#E48E00" opacity=".8"/>
+    </symbol>
+    <symbol id="ico-postgres" viewBox="0 0 24 24">
+      <path d="M12 3c5 0 9 3 9 8s-4 7-9 7-9-2-9-7 4-8 9-8z" fill="#336791"/>
+      <path d="M9 11h6v5H9z" fill="#fff" opacity=".6"/>
+    </symbol>
+    <symbol id="ico-sqlite" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="2" fill="#0E79B2"/>
+      <path d="M7 8h10M7 12h10M7 16h6" stroke="#fff"/>
+    </symbol>
+    <symbol id="ico-redis" viewBox="0 0 24 24">
+      <path d="M4 8l8-3 8 3-8 3-8-3zm0 5l8-3 8 3-8 3-8-3zm0 5l8-3 8 3-8 3-8-3z" fill="#D82C20"/>
+    </symbol>
+    <symbol id="ico-mongo" viewBox="0 0 24 24">
+      <path d="M12 2s6 5 6 12c0 5-4 7-6 8-2-1-6-3-6-8 0-7 6-12 6-12z" fill="#10A760"/>
+    </symbol>
+    <symbol id="ico-docker" viewBox="0 0 24 24">
+      <rect x="3" y="9" width="3" height="3" fill="#2496ED"/>
+      <rect x="6" y="9" width="3" height="3" fill="#2496ED"/>
+      <rect x="9" y="9" width="3" height="3" fill="#2496ED"/>
+      <rect x="12" y="9" width="3" height="3" fill="#2496ED"/>
+      <rect x="6" y="6" width="3" height="3" fill="#2496ED"/>
+      <rect x="9" y="6" width="3" height="3" fill="#2496ED"/>
+      <path d="M2 14h20c0 3-3 5-7 5H9c-4 0-7-2-7-5z" fill="#1D63B8"/>
+    </symbol>
+    <symbol id="ico-linux" viewBox="0 0 24 24">
+      <path d="M12 3c3 0 5 2.5 5 6v4c0 4-3 7-5 7s-5-3-5-7V9c0-3.5 2-6 5-6z" fill="#0B1220"/>
+      <ellipse cx="12" cy="13" rx="4.5" ry="5.2" fill="#FFFFFF"/>
+      <circle cx="10" cy="9" r="0.9" fill="#ffffff"/>
+      <circle cx="14" cy="9" r="0.9" fill="#ffffff"/>
+      <path d="M11 10.6h2" stroke="#F59E0B" stroke-linecap="round"/>
+      <path d="M8 20l2-1h4l2 1" stroke="#F59E0B" stroke-width="1.4" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-nginx" viewBox="0 0 24 24">
+      <path d="M12 2l10 6v8l-10 6L2 16V8l10-6z" fill="#269539"/>
+      <text x="12" y="15" text-anchor="middle" font-size="8" fill="#fff" font-family="ui-sans-serif,Arial">N</text>
+    </symbol>
+    <symbol id="ico-jenkins" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="9" fill="#D24939"/>
+      <circle cx="12" cy="10" r="4" fill="#F4D7D1"/>
+    </symbol>
+    <symbol id="ico-gha" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="#000"/>
+      <path d="M8 15c2 1 6 1 8 0" stroke="#fff"/>
+    </symbol>
+    <symbol id="ico-cloudflare" viewBox="0 0 24 24">
+      <circle cx="10" cy="13" r="5" fill="#F38020"/>
+      <circle cx="16" cy="13" r="3" fill="#FAAE40"/>
+    </symbol>
+    <symbol id="ico-pandas" viewBox="0 0 24 24">
+      <rect x="7" y="4" width="3" height="16" fill="#130654"/>
+      <rect x="14" y="4" width="3" height="16" fill="#E70488"/>
+    </symbol>
+    <symbol id="ico-tf" viewBox="0 0 24 24">
+      <path d="M4 12l8-6 8 6-8 6-8-6z" fill="#FF6F00"/>
+    </symbol>
+    <symbol id="ico-sklearn" viewBox="0 0 24 24">
+      <circle cx="8" cy="14" r="3" fill="#F89939"/>
+      <circle cx="15" cy="10" r="4" fill="#F26622"/>
+    </symbol>
+    <symbol id="ico-opencv" viewBox="0 0 24 24">
+      <circle cx="8" cy="8" r="3" fill="#5C3EE8"/>
+      <circle cx="16" cy="8" r="3" fill="#22D3EE"/>
+      <circle cx="12" cy="16" r="3" fill="#E879F9"/>
+    </symbol>
+    <symbol id="ico-fastapi" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="10" fill="#05998B"/>
+      <path d="M12 5v14" stroke="#fff"/>
+    </symbol>
+    <symbol id="ico-plotly" viewBox="0 0 24 24">
+      <rect x="4" y="6" width="3" height="12" fill="#3B82F6"/>
+      <rect x="10" y="10" width="3" height="8" fill="#60A5FA"/>
+      <rect x="16" y="12" width="3" height="6" fill="#93C5FD"/>
+    </symbol>
+    <symbol id="ico-rn" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="2" fill="#61DAFB"/>
+      <ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="#61DAFB"/>
+      <ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="#61DAFB" transform="rotate(60 12 12)"/>
+      <ellipse cx="12" cy="12" rx="9" ry="4" fill="none" stroke="#61DAFB" transform="rotate(120 12 12)"/>
+    </symbol>
+    <symbol id="ico-pwa" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="16" rx="3" fill="#111827"/>
+      <text x="12" y="16" text-anchor="middle" font-size="8" fill="#fff" font-family="ui-sans-serif,Arial">PWA</text>
+    </symbol>
+    <symbol id="ico-telegram" viewBox="0 0 24 24">
+      <path d="M3 12l18-8-4 16-6-5-4 3z" fill="#26A4E3"/>
+    </symbol>
+    <symbol id="ico-backend" viewBox="0 0 24 24">
+      <rect x="4" y="5" width="16" height="4" rx="1.5" fill="none" stroke="#a5b4fc" stroke-width="1.6"/>
+      <rect x="4" y="10" width="16" height="4" rx="1.5" fill="none" stroke="#a5b4fc" stroke-width="1.6"/>
+      <rect x="4" y="15" width="16" height="4" rx="1.5" fill="none" stroke="#a5b4fc" stroke-width="1.6"/>
+      <circle cx="8" cy="7" r="0.8" fill="#a5b4fc"/>
+      <circle cx="8" cy="12" r="0.8" fill="#a5b4fc"/>
+      <circle cx="8" cy="17" r="0.8" fill="#a5b4fc"/>
+    </symbol>
+    <symbol id="ico-frontend" viewBox="0 0 24 24">
+      <rect x="3" y="4" width="18" height="12" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.6"/>
+      <rect x="9" y="18" width="6" height="2" rx="1" fill="#93c5fd"/>
+    </symbol>
+    <symbol id="ico-database" viewBox="0 0 24 24">
+      <ellipse cx="12" cy="6" rx="8" ry="3" fill="none" stroke="#86efac" stroke-width="1.6"/>
+      <path d="M4 6v8c0 1.7 3.6 3 8 3s8-1.3 8-3V6" fill="none" stroke="#86efac" stroke-width="1.6"/>
+    </symbol>
+    <symbol id="ico-devops" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4" fill="none" stroke="#fca5a5" stroke-width="1.6"/>
+      <path d="M12 4v3M12 17v3M4 12h3M17 12h3M6.5 6.5l2 2M15.5 15.5l2 2M17.5 6.5l-2 2M8.5 15.5l-2 2" stroke="#fca5a5" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-ai" viewBox="0 0 24 24">
+      <path d="M8 8a4 4 0 018 0v6a4 4 0 01-8 0V8z" fill="none" stroke="#c084fc" stroke-width="1.6"/>
+      <path d="M10 10h4M10 13h4" stroke="#c084fc" stroke-width="1.6" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="ico-mobile" viewBox="0 0 24 24">
+      <rect x="7" y="3" width="10" height="18" rx="2" fill="none" stroke="#67e8f9" stroke-width="1.6"/>
+      <circle cx="12" cy="18" r="1" fill="#67e8f9"/>
+    </symbol>
+  </svg>
+
+  <div class="wrap">
+    <header class="nav">
+      <div class="brand">
+        <div class="logo"><img src="assets/logo1.png" alt="KTech logo" width="100" height="100" decoding="async"></div>
+      </div>
+      <nav class="navlinks" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#stack">Tech</a>
+      </nav>
+      <a class="cta" href="#contact">Contact</a>
+    </header>
+
+    <main>
+
+    <section class="hero">
+      <div>
+        <div class="badge" style="margin-bottom:10px">Software · AI · Platforms</div>
+        <h1>We design, build & ship digital products end-to-end.</h1>
+        <p class="lead">From AI/ML and enterprise platforms to e-learning, mobile, integrations, reporting and DevOps — we turn department goals into shipped software.</p>
+
+        <div class="stats">
+        <div class="panel stat"><div class="n" data-counter data-to="18" data-suffix="+">0</div><div>Projects delivered</div></div>
+        <div class="panel stat"><div class="n" data-counter data-to="8">0</div><div>Service areas</div></div>
+        <div class="panel stat"><div class="n" data-counter data-to="100" data-suffix="+">0</div><div>Technologies</div></div>
+        </div>
+
+        <div class="badges">
+          <span class="badge">AI/ML</span>
+          <span class="badge">Enterprise Systems</span>
+          <span class="badge">E-Learning</span>
+          <span class="badge">Mobile & PWA</span>
+          <span class="badge">Integrations</span>
+          <span class="badge">Reporting</span>
+          <span class="badge">QA & DevOps</span>
+        </div>
+      </div>
+
+      <div class="panel hero-media">
+        
+        <div class="hero-highlights" aria-label="Delivery highlights">
+          <div class="hero-highlight" aria-label="Clean UI craft highlight">
+            <div class="prompt-tag">Clean UI Craft</div>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <rect x="3" y="4" width="18" height="16" rx="2" ry="2" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="3" y1="9" x2="21" y2="9" stroke="currentColor" stroke-width="1.8"/>
+              <line x1="9" y1="9" x2="9" y2="20" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+            <p>We design component-driven dashboards with crisp typography, accessible contrast and interaction specs that front-end teams can ship without guesswork.</p>
+          </div>
+          <div class="hero-highlight" aria-label="Production-ready delivery highlight">
+            <div class="prompt-tag">Production-ready Delivery</div>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 3l7 4v5c0 5-3.5 8-7 9-3.5-1-7-4-7-9V7l7-4z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M9 12l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <p>Automated QA, CI/CD pipelines and observability baked in — every release graduates from staging to production with confidence and traceability.</p>
+          </div>
+          <div class="hero-highlight" aria-label="Analytics impact highlight">
+            <div class="prompt-tag">Analytics in Action</div>
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <line x1="4" y1="19" x2="20" y2="19" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="6" y="11" width="3" height="8" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="11" y="7" width="3" height="12" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+              <rect x="16" y="13" width="3" height="6" rx="1" fill="none" stroke="currentColor" stroke-width="1.8"/>
+            </svg>
+            <p>Real-time KPI walls, anomaly alerts and executive scorecards that keep leadership aligned on outcomes the moment data changes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="services">
+      <h2>What we do</h2>
+      <p class="sub">A clear catalog of capabilities distilled into client-friendly language.</p>
+      <div class="services">
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="4" y="4" width="16" height="16" rx="3"/>
+              <circle cx="9" cy="9" r="1"/>
+              <circle cx="15" cy="9" r="1"/>
+              <circle cx="9" cy="15" r="1"/>
+              <circle cx="15" cy="15" r="1"/>
+              <path d="M9 10v4M15 10v4M10 9h4M10 15h4"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Intelligence &amp; Insights</div>
+          <h3>Artificial Intelligence &amp; Data Science</h3>
+          <ul>
+            <li>AI/ML models (classification, OCR, anomaly detection)</li>
+            <li>ETL pipelines & real-time analytics</li>
+            <li>Statistical modeling & feature engineering</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="6" width="18" height="6" rx="2"/>
+              <rect x="3" y="12" width="18" height="6" rx="2"/>
+              <circle cx="7" cy="9" r="1"/>
+              <circle cx="7" cy="15" r="1"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Operations &amp; Core Systems</div>
+          <h3>Web Platforms &amp; Enterprise Systems</h3>
+          <ul>
+            <li>ERP / CRM / HRM systems</li>
+            <li>Attendance, payroll, registration flows</li>
+            <li>Hierarchy & performance analytics</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l6 3v3c0 5-3 8-6 9-3-1-6-4-6-9V6l6-3z"/>
+              <path d="M9 12l3 3 3-3"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Learning Experiences</div>
+          <h3>E-Learning Platforms (LMS)</h3>
+          <ul>
+            <li>Course & student management</li>
+            <li>Testing with progress tracking</li>
+            <li>Gamification + Docker code execution</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="7" y="3" width="10" height="18" rx="2"/>
+              <line x1="10" y1="18" x2="14" y2="18"/>
+            </svg>
+          </div>
+          <div class="eyebrow">On-the-go Delivery</div>
+          <h3>Mobile &amp; Cross-Platform Apps</h3>
+          <ul>
+            <li>Multi-module delivery & service apps</li>
+            <li>React Native, PWA, Telegram bots</li>
+            <li>Courier & partner management</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 7h6l3 3h7"/>
+              <path d="M4 17h7l3-3h6"/>
+              <circle cx="5" cy="17" r="1"/>
+              <circle cx="19" cy="7" r="1"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Automation &amp; Workflows</div>
+          <h3>Process Automation &amp; Digital Transformation</h3>
+          <ul>
+            <li>System integrations & smart workflows</li>
+            <li>Approval chains & KPI dashboards</li>
+            <li>Process mapping & automation</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3a5 5 0 015 5v3a5 5 0 01-10 0V8a5 5 0 015-5z"/>
+              <path d="M9 13l2 2 4-4"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Reliability &amp; Operations</div>
+          <h3>Quality Engineering &amp; DevOps</h3>
+          <ul>
+            <li>Automated testing & pipelines</li>
+            <li>CI/CD & deployment monitoring</li>
+            <li>Containerization & scalability</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M7 2v6a3 3 0 106 0V2"/>
+              <path d="M8 13h8"/>
+              <path d="M10 17h4"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Connected Systems</div>
+          <h3>Integration &amp; Middleware</h3>
+          <ul>
+            <li>API gateways (POS, banking, CRM)</li>
+            <li>XML/JSON sync & data exchange</li>
+            <li>Event-driven architecture</li>
+          </ul>
+        </div>
+        <div class="panel card">
+          <div class="card-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="4" y1="19" x2="20" y2="19"/>
+              <rect x="6" y="11" width="3" height="8" rx="1"/>
+              <rect x="11" y="7" width="3" height="12" rx="1"/>
+              <rect x="16" y="13" width="3" height="6" rx="1"/>
+            </svg>
+          </div>
+          <div class="eyebrow">Decision Support</div>
+          <h3>Reporting &amp; Analytics</h3>
+          <ul>
+            <li>BI dashboards & KPI monitoring</li>
+            <li>Automated report generation</li>
+            <li>Interactive visualization</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Selected projects</h2>
+      <p class="sub">A quick taste of recent work. Tech tags based on your capabilities.</p>
+      <div class="grid">
+        <div class="panel proj">
+          <div class="pname">SKUD</div>
+          <div class="pdesc">Attendance & time-tracking: schedules, leave requests, SIGUR integration, timesheets, payroll export.</div>
+          <div class="chips">
+            <span class="chip">Laravel</span><span class="chip">React</span><span class="chip">Bootstrap</span><span class="chip">Docker</span><span class="chip">MySQL</span>
+          </div>
+        </div>
+        <div class="panel proj">
+          <div class="pname">Corporate Management Platform</div>
+          <div class="pdesc">Employee CRUD, questionnaire builder, org chart, probation tracking, analytics dashboard.</div>
+          <div class="chips">
+            <span class="chip">Yii2</span><span class="chip">React</span><span class="chip">Material UI</span><span class="chip">MySQL</span>
+          </div>
+        </div>
+        <div class="panel proj">
+          <div class="pname">GBI CRM</div>
+          <div class="pdesc">Resident & event CRM: registration, time tracking, branch management, statistics.</div>
+          <div class="chips">
+            <span class="chip">Laravel</span><span class="chip">Bootstrap</span><span class="chip">MySQL</span>
+          </div>
+        </div>
+        <div class="panel proj">
+          <div class="pname">QIS Management Platform</div>
+          <div class="pdesc">Student & course management, mentor assignments, attendance control, grading.</div>
+          <div class="chips">
+            <span class="chip">Laravel</span><span class="chip">React</span><span class="chip">Material UI</span><span class="chip">MySQL</span>
+          </div>
+        </div>
+        <div class="panel proj">
+          <div class="pname">MVDBX</div>
+          <div class="pdesc">Legal workflow portal: consultations, court sessions, lawyer comments, docs & reporting.</div>
+          <div class="chips">
+            <span class="chip">WordPress</span><span class="chip">PHP</span><span class="chip">JavaScript</span><span class="chip">MySQL</span>
+          </div>
+        </div>
+        <div class="panel proj">
+          <div class="pname">SKUD Telegram Bot</div>
+          <div class="pdesc">Automatic lateness/absence notifications for staff with monthly fine tracking.</div>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">MySQL</span><span class="chip">Linux</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack">
+      <h2>Our tech stack</h2>
+      <p class="sub">A pragmatic toolbox across backend, frontend, data, mobile, DevOps & more.</p>
+      <div class="stack">
+        <div class="panel layer"><h4><svg class="hico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-backend"/></svg> Backend</h4><div class="chips"><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-py"/></svg>Python</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-php"/></svg>PHP</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-go"/></svg>Golang</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-js"/></svg>Node.js</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-java"/></svg>Java (Spring)</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-swift"/></svg>Swift</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-rust-crab"/></svg>Rust</span></div></div>
+        <div class="panel layer"><h4><svg class="hico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-frontend"/></svg> Frontend</h4><div class="chips"><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-react"/></svg>React</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-vue"/></svg>Vue</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-next"/></svg>Next.js</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-ts"/></svg>TypeScript</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-tailwind"/></svg>Tailwind</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-mui"/></svg>Material UI</span></div></div>
+        <div class="panel layer"><h4><svg class="hico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-database"/></svg> Databases</h4><div class="chips"><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-mysql"/></svg>MySQL</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-postgres"/></svg>PostgreSQL</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-sqlite"/></svg>SQLite</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-redis"/></svg>Redis</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-mongo"/></svg>MongoDB</span></div></div>
+        <div class="panel layer"><h4><svg class="hico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-devops"/></svg> DevOps</h4><div class="chips"><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-docker"/></svg>Docker</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-linux"/></svg>Linux</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-nginx"/></svg>NGINX</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-jenkins"/></svg>Jenkins</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-gha"/></svg>GitHub Actions</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-cloudflare"/></svg>Cloudflare</span></div></div>
+        <div class="panel layer"><h4><svg class="hico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-ai"/></svg> Data & AI</h4><div class="chips"><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-pandas"/></svg>Pandas</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-tf"/></svg>TensorFlow</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-sklearn"/></svg>scikit-learn</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-opencv"/></svg>OpenCV</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-fastapi"/></svg>FastAPI</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-plotly"/></svg>Plotly</span></div></div>
+        <div class="panel layer"><h4><svg class="hico" viewBox="0 0 24 24" aria-hidden="true"><use href="#ico-mobile"/></svg> Mobile & Bots</h4><div class="chips"><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-rn"/></svg>React Native</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-pwa"/></svg>PWA</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-telegram"/></svg>Telegram Bot API</span><span class="chip"><svg class="ico" viewBox="0 0 24 24"><use href="#ico-swift"/></svg>Swift</span></div></div>
+      </div>
+    </section>
+
+    <section id="partners">
+      <h2>Our partners</h2>
+      <div class="infinite-slider partners-slider" aria-label="Partners">
+        <div class="slider-track" data-infinite-track>
+          <div class="slide"><img src="assets/partners/ats_logo.png" alt="ATS" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/byd_logo.png" alt="BYD" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/chery_logo.png" alt="Chery" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/dastras_logo.png" alt="Dastras" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/dit_logo.png" alt="DIT" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/dusti_logo.png" alt="Dusti" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/evar_logo.png" alt="Evar" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/gen_logo.png" alt="GEN" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/hirad_logo.png" alt="Hirad" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/honaiMan_logo.png" alt="HonaiMan" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/jac_logo.png" alt="JAC" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/jysk_logo.png" alt="JYSK" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/kano_logo.png" alt="Kano" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/madad_logo.png" alt="Madad" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/mdis_logo.png" alt="MDIS" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/medci_logo.png" alt="Medci" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/salomat_logo.png" alt="Salomat" width="140" height="60" decoding="async" loading="lazy"></div>
+          <div class="slide"><img src="assets/partners/tajMotors_logo.png" alt="TajMotors" width="140" height="60" decoding="async" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel ctaarea">
+      <div class="cta-copy">
+        <div class="big">Have a project in mind?</div>
+        <div class="sub">Tell us your problem — we’ll propose a roadmap in 48 hours.</div>
+      </div>
+      <div class="cta-actions">
+        <a class="cta primary" href="#contact">Get a proposal</a>
+        <a class="cta ghost" href="#">Download brochure</a>
+      </div>
+      <div class="contact-cred">
+        <div>Диловар Машрабов</div>
+        <div><a href="mailto:d.mashrabov@koinotinav.com">d.mashrabov@koinotinav.com</a></div>
+        <div><a href="tel:+992556550088">+992 556-55-00-88</a></div>
+      </div>
+    </section>
+
+    </main>
+
+    <footer>
+      <img src="assets/logo1.png" alt="KTech logo" width="24" height="24" loading="lazy" style="height:18px;vertical-align:middle;margin-right:8px">
+      © KTech
+    </footer>
+  </div>
+</body>
+</html>
